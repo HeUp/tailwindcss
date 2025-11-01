@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наш Сайт имба</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="./fonts/Roboto-Regular.ttf" rel="stylesheet">
+    <script src="../js/app.js" defer></script>
+    <link rel="shortcut icon" href="../img/logo.png" type="image/x-icon">
+    <link href="../css/stylesheet.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="h-14 bg-linear-to-r from-cyan-500 to-blue-500">
+    <header class="bg-gray-700 text-white text-3xl text-center py-4" id="contactsSummit">
+        <h1 class="text-3xl font-bold">Контактные данные</h1>
+    </header>
+    <nav class="navbar grid grid-center justify-between bg-gray-700 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5" id="navbar">
+        <a href="../website.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Главная</button></a>
+        <a href="./services.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Услуги</button></a>
+        <a href="./pricing.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Прайс лист</button></a>
+        <a href="./entry.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Запись</button></a>
+        <a href="contacts.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Контакты</button></a>
+    </nav>
+    <main>
+         <section class="flex justify-center mt-10">
+            <form class="bg-slate-700 text-white shadow-md rounded-xl p-4 text-center w-100 m-0 hover:shadow-lg transition">
+                <h2 class="text-xl font-bold">Связаться с нами</h2>
+                <label for="name">Имя:</label>
+                <input type="text" placeholder="Ваше имя..." class="inputfield" id="name" required><br>
+                <label for="email">Email:</label>
+                <input type="email" placeholder="Ваша почта..." class="inputfield" id="email" required><br>
+                <label for="message">Сообщение:</label>
+                <textarea placeholder="Ваши добрые слова" class="inputfield" id="message" required></textarea><br>
+                <button type="submit" class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Отправить</button>
+            </form>
+        </section>
+        <section class="flex justify-center mt-10">
+            <div class="bg-slate-700 text-white shadow-md rounded-xl p-4 text-center w-100 m-0 hover:shadow-lg transition">
+            <p><b>Контактная информация</b></p>
+                <ul><b>Абакумов Станислав</b>
+                    <li class="">+7(996)068-79-68</li>
+                    <li class=""><a href="mailto:spike15072007@gmail.com">spike15072007@gmail.com</a></li>
+                    <li class=""><a href="github.com/HeUp">Github</a></li>
+                    <li class=""><a href="telegram.com/Sxnctified">Telegram</a></li>
+                </ul>
+                <ul><b>Московцов Иван</b>
+                    <li class="">+7(928)248-29-12</li>
+                    <li class=""><a href="mailto:darkforestowner@gmail.com">darkforestowner@gmail.com</a></li>
+                    <li class=""><a href="telegram.com/MoonLight34352">Telegram</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+     <footer class="flex flex-column justify-center m-4">
+        <p class="block text-white max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700">
+        Сайт сделан на базовом html, tailwindcss, js,<br>
+        а так же молитвах фронтендеров.<br>
+        Все права защищены. ©</p>
+    </footer>
+</body>
+</html>

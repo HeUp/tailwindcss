@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наш Сайт имба</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="./fonts/Roboto-Regular.ttf" rel="stylesheet">
+    <script src="../js/app.js" defer></script>
+    <link rel="shortcut icon" href="../img/logo.png" type="image/x-icon">
+    <link href="../css/stylesheet.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>   
+</head>
+<body class="h-14 bg-linear-to-r from-cyan-500 to-blue-500">
+    <header class="bg-gray-700 text-white text-3xl text-center py-4" id="pricingSummit">
+        <h1 class="text-3xl font-bold">Прайс лист</h1>
+    </header>
+    <nav class="navbar grid grid-center justify-around bg-gray-700 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5" id="navbar">
+        <a href="../website.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Главная</button></a>
+        <a href="./services.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Услуги</button></a>
+        <a href="pricing.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Прайс лист</button></a>
+        <a href="./entry.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Запись</button></a>
+        <a href="./contacts.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Контакты</button></a>
+    </nav>
+    <main class="flex flex-column justify-center">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 p-6">
+            <div class="bg-slate-700 text-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+                <h1 class="text-xl font-bold">Диагностика авто</h1>
+                <p class="text-white mb-3">500 руб</p>
+            </div>
+            <div class="bg-slate-700 text-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+                <h1 class="text-xl font-bold">Пескоструйный аппарат</h1>
+                <p class="text-white mb-3">1.500 руб.</p>
+            </div>
+            <div class="bg-slate-700 text-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+                <h1 class="text-xl font-bold">Покраска авто</h1>
+                <p class="text-white mb-3">7.000$</p>
+            </div>
+             <div class="bg-slate-700 text-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+                <h1 class="text-xl font-bold">Автоэлектрик</h1>
+                <p class="text-white mb-3">2 банки колы/2.000 руб</p>
+            </div>
+            <div class="bg-slate-700 text-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+                <h1 class="text-xl font-bold">Балансировка</h1>
+                <p class="text-white mb-3">500 руб</p>
+            </div>
+            <div class="bg-slate-700 text-white shadow-md rounded-xl p-4 text-center hover:shadow-lg transition">
+                <h1 class="text-xl font-bold">Мойка автомобиля</h1>
+                <p class="text-white mb-3">4 спасибо</p>
+            </div>
+        </div>
+    </main>
+    <footer class="flex flex-column justify-center m-4">
+        <p class="block text-white max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700">
+        Сайт сделан на базовом html, tailwindcss, js,<br>
+        а так же молитвах фронтендеров.<br>
+        Все права защищены. ©</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наш Сайт имба</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="../css/stylesheet.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+</head>
+<body class="h-14 bg-linear-to-r from-cyan-500 to-blue-500">
+    <header class="bg-gray-700 text-white text-3xl text-center py-4" id="websiteSummit">
+        <h1 class="text-3xl font-bold">Добро пожаловать!</h1>
+        <p class="text-center text-xl font-bold">Рады видеть вас в нашем автосервисе "Принимай, не доломай!"</p>
+    </header>
+    <div class="flex justify-center gap-10 py-5 bg-linear-to-t from-sky-500 to-indigo-500">
+        <div>
+            <img src="img/logo2.png" class="" width="50px">
+        </div>
+        <div class="">
+            <a href="#navbar"><button class="">Меню</button></a>
+        </div>
+    </div>
+        <nav class="navbar grid grid-center justify-around bg-gray-700 grid-cols-1 sm:grid-cols-2 lg:grid-cols-5" id="navbar">
+            <a href="website.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Главная</button></a>
+            <a href="pages/services.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Услуги</button></a>
+            <a href="pages/pricing.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Цены</button></a>
+            <a href="pages/entry.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Запись</button></a>
+            <a href="pages/contacts.html"><button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Контакты</button></a>
+        </nav>
+
+    <main class="flex flex-column justify-center mt-4">
+        <article class="block text-white max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700">
+            <figure>
+                Работник месяца
+                <img src="img/cat1.webp" width="300px">
+            </figure>
+            <figcaption>
+                <p> Это Люся :3</p>
+            </figcaption>
+            <button class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Поддержать меня</button>
+            <section class="block max-w-sm p-6 bg-white border text-white border-gray-200 rounded-lg shadow-sm hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700">
+                <p>Кстати, мы также активно принимаем новых сотрудников любого уровня на работу!</p>
+            </section>
+        </article>
+    </main>
+    <aside>
+        <a href="#websiteSummit"><button type="button" class="m-4 p-4 text-lg rounded-xl font-semibold border-sky-800 border-2 bg-sky-300 hover:bg-sky-700">Наверх</button></a>
+    </aside>
+    <footer class="flex flex-column justify-center m-4">
+        <p class="block text-white max-w-sm p-6 bg-white border border-gray-200 rounded-lg shadow-sm hover:bg-gray-100 dark:bg-gray-800 dark:border-gray-700 dark:hover:bg-gray-700">
+        Сайт сделан на базовом html, tailwindcss, js,<br>
+        а так же молитвах фронтендеров.<br>
+        Все права защищены. ©</p>
+    </footer>
+</head>
+</body>
+</html>
